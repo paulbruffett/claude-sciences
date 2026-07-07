@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# uv
+uv.lock
+
+# generated data / artifacts
+*.duckdb
+data/*.parquet
+
+# OS
+.DS_Store
